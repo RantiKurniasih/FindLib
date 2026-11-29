@@ -29,7 +29,7 @@ Tujuan pengembangan FINDLIB adalah:
 
 ## 3. Aktor Sistem
 
-FINDLIB memiliki dua aktor utama.
+FINDLIB memiliki dua aktor utama, yaitu pengunjung dan admin.
 
 ### A. Pengunjung
 
@@ -131,17 +131,33 @@ Kegiatan Scrum yang direncanakan meliputi:
 
 ## 8. Tim Pengembang
 
-| Nama | Peran |
-|---|---|
-| Ranti Kurniasih | Scrum Master |
-| Kallyn Renanda Putri | Product Owner |
-| Chintia Andana Lestari | Developer 1 |
-| Dwi Anggara | Developer 2 |
-| Nadya Trialika | Developer 3 |
+## Kelompok 2 Ilmu Komputer B
+| Nama | NIM | Peran |
+|---|---|---|
+| Ranti Kurniasih | F1G125048 | Scrum Master |
+| Kallyn Renanda Putri | F1G125035 | Product Owner |
+| Chintia Andana Lestari | F1G125027 | Developer 1 |
+| Dwi Anggara | F1G125056 | Developer 2 |
+| Nadya Trialika | F1G125045 | Developer 3 |
 
 ## 9. Cara Menjalankan Aplikasi
 
-Berikut langkah-langkah menjalankan aplikasi FINDLIB menggunakan Laragon.
+### A. Mengakses Aplikasi FINDLIB
+
+Aplikasi FINDLIB dapat diakses secara online melalui browser tanpa perlu menginstal Laragon atau melakukan konfigurasi database.
+
+1. Buka Google Chrome atau browser lainnya.
+2. Masukkan link aplikasi FINDLIB pada kolom alamat browser.
+3. Pengguna juga dapat memindai QR Code FINDLIB untuk membuka aplikasi secara langsung.
+4. Setelah halaman terbuka, pengguna dapat menggunakan fitur-fitur yang tersedia pada aplikasi FINDLIB.
+
+**Link Aplikasi:** [https://findlib-fmipa-uho.free.nf/](https://findlib-fmipa-uho.free.nf/)
+
+**QR Code Aplikasi:** ![QR Code FINDLIB](qr-code-findlib.jpg)
+
+### B. Menjalankan Aplikasi Secara Lokal (Developer)
+
+Bagi developer yang ingin menjalankan atau mengembangkan aplikasi FINDLIB melalui komputer sendiri, ikuti langkah-langkah berikut:
 
 1. Instal Laragon, Visual Studio Code, dan Git.
 2. Buka folder `C:\laragon\www` pada komputer.
@@ -154,18 +170,14 @@ Berikut langkah-langkah menjalankan aplikasi FINDLIB menggunakan Laragon.
 
 5. Buka Laragon dan klik **Start All** untuk menjalankan Apache dan MySQL.
 6. Buka folder `FindLib` menggunakan Visual Studio Code.
-7. Buka phpMyAdmin atau aplikasi pengelola database MySQL yang tersedia.
-8. Buat database sesuai konfigurasi proyek FINDLIB.
-9. Impor file SQL yang disediakan tim pengembang.
-10. Sesuaikan konfigurasi koneksi database pada file PHP yang digunakan proyek.
-11. Pastikan layanan Apache dan MySQL berjalan.
-12. Buka Google Chrome dan masukkan alamat berikut:
+7. Buat database sesuai konfigurasi proyek FINDLIB melalui phpMyAdmin.
+8. Impor file SQL yang disediakan tim pengembang.
+9. Sesuaikan konfigurasi koneksi database dengan pengaturan lokal.
+10. Buka browser dan masukkan alamat berikut:
 
    ```text
    http://localhost/FindLib/
    ```
-
-13. Jika seluruh konfigurasi benar dan kode aplikasi sudah tersedia, halaman utama FINDLIB akan ditampilkan.
 
 ## 11. Dokumentasi Produk
 
@@ -175,6 +187,7 @@ Dokumentasi kebutuhan dan pengembangan produk tersedia pada:
 - [Software Requirements](docs/requirements.md)
 - [Sprint Review](docs/sprint-review.md)
 
+
 ## 12. Informasi Proyek
 
 - Nama proyek: FINDLIB (Find Library)
@@ -182,4 +195,4 @@ Dokumentasi kebutuhan dan pengembangan produk tersedia pada:
 - Fakultas: Matematika dan Ilmu Pengetahuan Alam
 - Metode pengembangan: Scrum
 - Durasi rencana: 4 minggu
-- Repository: https://github.com/RantiKurniasih/FindLib
+- Repository: [GitHub FINDLIB](https://github.com/RantiKurniasih/FindLib)
