@@ -131,7 +131,7 @@ Kegiatan Scrum yang direncanakan meliputi:
 
 ## 8. Tim Pengembang
 
-## Kelompok 2 Ilmu Komputer B
+### Kelompok 2 Ilmu Komputer B
 | Nama | NIM | Peran |
 |---|---|---|
 | Ranti Kurniasih | F1G125048 | Scrum Master |
@@ -195,4 +195,4 @@ Dokumentasi kebutuhan dan pengembangan produk tersedia pada:
 - Fakultas: Matematika dan Ilmu Pengetahuan Alam
 - Metode pengembangan: Scrum
 - Durasi rencana: 4 minggu
-- Repository: [GitHub FINDLIB](https://github.com/RantiKurniasih/FindLib)
+- Repository: (https://github.com/RantiKurniasih/FindLib)
