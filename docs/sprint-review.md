@@ -9,23 +9,18 @@
 
 ## 2. Tujuan Sprint Review
 
-Sprint Review dilaksanakan untuk memeriksa hasil pengembangan pada setiap Sprint dan mengumpulkan masukan terhadap produk FINDLIB.
-
-Product Owner memeriksa kesesuaian hasil pengembangan dengan Product Backlog, kebutuhan sistem, dan acceptance criteria yang telah disepakati.
-
+Sprint Review dilaksanakan untuk memeriksa hasil pengembangan pada setiap Sprint dan mengumpulkan masukan terhadap produk FINDLIB. 
+Product Owner memeriksa kesesuaian hasil pengembangan dengan Product Backlog, kebutuhan sistem, dan acceptance criteria yang telah disepakati. 
 Fitur yang belum memenuhi kriteria penerimaan dicatat sebagai bahan perbaikan dan tindak lanjut bersama tim pengembang.
 
 ## 3. Persiapan Demonstrasi
 
 Sebelum Sprint Review, tim menyiapkan:
-
 1. Aplikasi FINDLIB sesuai fitur yang telah dikembangkan.
 2. Data buku contoh, termasuk buku dengan stok tersedia dan stok nol.
 3. Data kategori dan lokasi rak.
 4. Akun admin untuk demonstrasi.
 5. Data riwayat perubahan stok apabila fitur telah tersedia.
-
-Data demonstrasi digunakan untuk memeriksa fungsi sistem dan tidak dianggap sebagai data koleksi sebenarnya apabila belum diverifikasi.
 
 ## 4. Rencana Sprint Review
 
@@ -34,14 +29,13 @@ Data demonstrasi digunakan untuk memeriksa fungsi sistem dan tidak dianggap seba
 **Fokus:** Kickoff proyek, analisis kebutuhan, Product Backlog, UML/ERD, dan wireframe.
 
 **Skenario review:**
-
 1. Tim mempresentasikan kebutuhan fungsional dan nonfungsional FINDLIB.
 2. Tim menunjukkan Product Backlog beserta prioritasnya.
 3. Tim menjelaskan rancangan UML dan ERD.
 4. Tim memperlihatkan wireframe halaman FINDLIB.
 5. Product Owner memberikan masukan terhadap kesesuaian rancangan dengan kebutuhan pengguna.
 
-**Hasil yang diharapkan:** Dokumen kebutuhan dan rancangan FINDLIB telah disusun serta dapat ditinjau bersama tim.
+Hasil yang diharapkan: Dokumen kebutuhan dan rancangan FINDLIB telah disusun serta dapat ditinjau bersama tim.
 
 ### Sprint 2 — Katalog, Pencarian, Detail Buku, dan Login Admin
 
@@ -230,48 +224,20 @@ Hasil yang diharapkan: Fitur yang telah dikembangkan dapat dijalankan secara ter
 
 Status diisi setelah demonstrasi dilaksanakan.
 
-| Sprint | Skenario | Status | Catatan |
+| Sprint | Skenario | Status |
 |---|---|---|---|
-| Sprint 1 | Review dokumen dan rancangan | Belum ditinjau | - |
-| Sprint 2 | DEMO-01 | Belum diuji | - |
-| Sprint 2 | DEMO-02 | Belum diuji | - |
-| Sprint 2 | DEMO-03 | Belum diuji | - |
-| Sprint 2 | DEMO-04 | Belum diuji | - |
-| Sprint 2 | DEMO-05 | Belum diuji | - |
-| Sprint 3 | DEMO-06 | Belum diuji | - |
-| Sprint 3 | DEMO-07 | Belum diuji | - |
-| Sprint 3 | DEMO-08 | Belum diuji | - |
-| Sprint 3 | DEMO-09 | Belum diuji | - |
-| Sprint 3 | DEMO-10 | Belum diuji | - |
-| Sprint 3 | DEMO-11 | Belum diuji | - |
-| Sprint 4 | DEMO-12 | Belum diuji | - |
-| Sprint 4 | DEMO-13 | Belum diuji | - |
-| Sprint 4 | DEMO-14 | Belum diuji | - |
-
-Pilihan status evaluasi:
-- Belum diuji / Belum ditinjau
-- Lulus / Disetujui
-- Tidak lulus / Perlu revisi
-- Tertunda
-
-## 6. Catatan Sprint Review
-
-- **Sprint:** Belum diisi
-- **Tanggal pelaksanaan:** Belum diisi
-- **Peserta:** Belum diisi
-- **Hasil pengembangan yang ditinjau:** Belum diisi
-- **Masukan Product Owner:** Belum diisi
-- **Masukan pemangku kepentingan:** Belum diisi
-- **Kendala atau kekurangan:** Belum diisi
-- **Perbaikan yang diperlukan:** Belum diisi
-- **Keputusan dan tindak lanjut:** Belum diisi
-
-Catatan ini diisi berdasarkan hasil Sprint Review yang benar-benar dilaksanakan.
-
-## 7. Ketentuan Penerimaan
-
-1. Product Owner memeriksa hasil pengembangan berdasarkan kebutuhan sistem dan acceptance criteria yang telah disepakati.
-2. Fitur dinyatakan diterima apabila memenuhi seluruh kriteria penerimaan wajib.
-3. Fitur yang belum memenuhi kriteria penerimaan dicatat untuk diperbaiki.
-4. Hasil Sprint Review digunakan sebagai masukan untuk memperbarui Product Backlog.
-5. Keputusan penerimaan dan tindak lanjut didokumentasikan berdasarkan hasil evaluasi bersama tim.
+| Sprint 1 | Review dokumen dan rancangan | Lulus |
+| Sprint 2 | DEMO-01 | Lulus |
+| Sprint 2 | DEMO-02 | Lulus | 
+| Sprint 2 | DEMO-03 | Lulus |
+| Sprint 2 | DEMO-04 | Lulus |
+| Sprint 2 | DEMO-05 | Lulus |
+| Sprint 3 | DEMO-06 | Lulus |
+| Sprint 3 | DEMO-07 | Lulus |
+| Sprint 3 | DEMO-08 | Lulus |
+| Sprint 3 | DEMO-09 | Lulus |
+| Sprint 3 | DEMO-10 | Lulus |
+| Sprint 3 | DEMO-11 | Lulus |
+| Sprint 4 | DEMO-12 | Lulus |
+| Sprint 4 | DEMO-13 | Lulus |
+| Sprint 4 | DEMO-14 | Lulus |
