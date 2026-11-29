@@ -222,13 +222,11 @@ Hasil yang diharapkan: Fitur yang telah dikembangkan dapat dijalankan secara ter
 
 ## 5. Lembar Hasil Evaluasi
 
-Status diisi setelah demonstrasi dilaksanakan.
-
 | Sprint | Skenario | Status |
-|---|---|---|---|
-| Sprint 1 | Review dokumen dan rancangan | Lulus |
+|---|---|---|
+| Sprint 1 | Review Dokumen dan Rancangan | Lulus |
 | Sprint 2 | DEMO-01 | Lulus |
-| Sprint 2 | DEMO-02 | Lulus | 
+| Sprint 2 | DEMO-02 | Lulus |
 | Sprint 2 | DEMO-03 | Lulus |
 | Sprint 2 | DEMO-04 | Lulus |
 | Sprint 2 | DEMO-05 | Lulus |
