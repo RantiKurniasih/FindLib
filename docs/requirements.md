@@ -2,267 +2,278 @@
 
 ## 1. Identitas Dokumen
 
-- Nama sistem: FINDLIB (Find Library)
-- Institusi: FMIPA Universitas Halu Oleo
-- Jenis aplikasi: Website informasi ketersediaan buku
-- Status: Draft — Perlu dikonfirmasi
+- **Nama sistem:** FINDLIB (Find Library)
+- **Institusi:** FMIPA Universitas Halu Oleo
+- **Jenis aplikasi:** Website informasi ketersediaan buku
+- **Status:** Final
 
 ## 2. Deskripsi Sistem
 
 FINDLIB merupakan sistem informasi berbasis website untuk menampilkan informasi koleksi dan ketersediaan buku Ruang Baca FMIPA Universitas Halu Oleo.
 
-Sistem terdiri atas dua aktor, yaitu Pengunjung dan Admin.
-
-Pengunjung menggunakan sistem untuk memperoleh informasi buku, sedangkan Admin menggunakan sistem untuk mengelola data.
+Sistem melibatkan dua aktor utama, yaitu Pengunjung dan Admin. Pengunjung dapat mencari buku berdasarkan judul, penulis, atau kategori tanpa harus login. Admin bertugas mengelola data koleksi buku, kategori, lokasi rak, serta memperbarui stok dan status ketersediaan buku.
 
 ## 3. Kebutuhan Fungsional
 
-Kebutuhan fungsional adalah fungsi yang harus disediakan oleh sistem.
+Kebutuhan fungsional menjelaskan fungsi yang harus disediakan oleh sistem FINDLIB.
 
-### FR-01 — Menampilkan Katalog Buku
+### FR-01 — Beranda dan Katalog
 
 **Aktor:** Pengunjung
 
-Sistem harus menyediakan halaman katalog yang dapat diakses tanpa login dan menampilkan daftar buku yang tersimpan.
+Sistem harus menampilkan halaman utama FINDLIB dan daftar katalog koleksi buku yang dapat diakses tanpa login.
 
 **Kriteria verifikasi:**
+- Pengunjung dapat membuka halaman utama tanpa login.
+- Sistem menampilkan daftar koleksi buku yang tersimpan.
+- Pengunjung hanya dapat melihat informasi dan tidak dapat mengelola data.
 
-- Katalog dapat dibuka tanpa login.
-- Buku yang tersimpan ditampilkan pada katalog.
-- Pengunjung tidak memperoleh hak pengelolaan.
-
-### FR-02 — Mencari Buku
+### FR-02 — Pencarian Buku
 
 **Aktor:** Pengunjung
 
-Sistem harus memungkinkan pengunjung mencari buku menggunakan kata kunci.
+Sistem harus menyediakan fitur pencarian dan penyaringan buku berdasarkan judul, penulis, atau kategori.
 
 **Kriteria verifikasi:**
+- Pengunjung dapat memasukkan kata kunci pencarian.
+- Sistem menampilkan buku yang sesuai dengan kata kunci.
+- Sistem memberikan informasi apabila buku tidak ditemukan.
 
-- Pengunjung dapat memasukkan kata kunci.
-- Sistem menampilkan hasil yang sesuai.
-- Sistem menampilkan pesan apabila hasil tidak ditemukan.
-
-### FR-03 — Melihat Detail Buku
+### FR-03 — Detail dan Lokasi Rak
 
 **Aktor:** Pengunjung
 
-Sistem harus menampilkan informasi detail buku yang dipilih dari katalog.
+Sistem harus menampilkan detail informasi buku yang dipilih, termasuk informasi lokasi rak tempat buku disimpan.
 
-Informasi minimal meliputi:
-
+Informasi buku meliputi:
+- Nomor katalog.
 - Judul buku.
-- Penulis.
+- Penulis atau pengarang.
+- Penerbit.
+- Tahun terbit.
 - Kategori.
-- Lokasi rak.
+- Kode lokasi rak.
+- Nama lokasi rak.
 
-Informasi tambahan seperti penerbit, tahun terbit, ISBN, dan gambar sampul: **Perlu dikonfirmasi**.
+**Kriteria verifikasi:**
+- Pengunjung dapat membuka detail buku dari katalog.
+- Informasi buku ditampilkan sesuai data yang tersimpan.
+- Lokasi rak ditampilkan agar pengunjung mengetahui tempat buku berada.
 
-### FR-04 — Melihat Ketersediaan Buku
+### FR-04 — Status Ketersediaan
 
 **Aktor:** Pengunjung
 
-Sistem harus menampilkan jumlah stok, status ketersediaan, dan waktu pembaruan data.
+Sistem harus menampilkan jumlah stok dan status ketersediaan buku berdasarkan jumlah stok yang tersimpan di database.
 
-**Aturan bisnis:**
-
+**Aturan status ketersediaan:**
 - Stok lebih dari 0: Tersedia.
 - Stok sama dengan 0: Tidak Tersedia.
-- Stok tidak boleh negatif.
-- Waktu pembaruan harus berasal dari data perubahan yang tercatat.
 
-### FR-05 — Login dan Logout Admin
+**Kriteria verifikasi:**
+- Jumlah stok buku ditampilkan.
+- Status ketersediaan mengikuti jumlah stok.
+- Status diperbarui sesuai perubahan stok yang berhasil disimpan.
+
+### FR-05 — Login Admin
 
 **Aktor:** Admin
 
-Sistem harus menyediakan autentikasi untuk membatasi akses halaman pengelolaan.
+Sistem harus menyediakan fitur autentikasi login bagi Admin sebelum mengakses halaman pengelolaan.
 
 **Kriteria verifikasi:**
-
-- Login berhasil untuk kredensial valid.
-- Login ditolak untuk kredensial tidak valid.
-- Halaman admin terlindungi dari akses tanpa login.
-- Logout mengakhiri sesi pengguna.
+- Admin dapat login menggunakan kredensial yang valid.
+- Sistem menolak login dengan kredensial yang tidak valid.
+- Halaman pengelolaan tidak dapat diakses tanpa autentikasi.
 
 ### FR-06 — Dashboard Admin
 
 **Aktor:** Admin
 
-Sistem harus menyediakan dashboard yang menampilkan ringkasan data koleksi.
-
-Informasi yang diusulkan:
-
-- Total judul buku.
-- Total stok buku.
-- Jumlah judul yang tersedia.
-- Jumlah judul dengan stok nol.
-
-Rincian indikator dashboard: **Perlu dikonfirmasi**.
-
-### FR-07 — Mengelola Data Buku
-
-**Aktor:** Admin
-
-Sistem harus memungkinkan admin:
-
-- Menambahkan buku.
-- Melihat daftar buku.
-- Mengubah informasi buku.
-- Menghapus data buku.
-
-Sistem harus melakukan validasi terhadap data wajib sebelum menyimpan perubahan.
-
-### FR-08 — Mengelola Stok Buku
-
-**Aktor:** Admin
-
-Sistem harus memungkinkan admin memperbarui jumlah stok buku.
+Sistem harus menyediakan dashboard yang menampilkan ringkasan statistik koleksi buku untuk membantu Admin memantau data koleksi.
 
 **Kriteria verifikasi:**
+- Dashboard hanya dapat diakses oleh Admin yang telah login.
+- Sistem menampilkan ringkasan statistik koleksi sesuai data yang tersedia.
+- Informasi dashboard mengikuti data terbaru yang tersimpan.
 
-- Admin dapat mengubah stok.
-- Sistem menolak stok negatif.
-- Perubahan stok disimpan.
+### FR-07 — Tambah Buku
+
+**Aktor:** Admin
+
+Sistem harus memungkinkan Admin menambahkan data koleksi buku baru beserta kategori, lokasi rak, dan stok awal.
+
+**Kriteria verifikasi:**
+- Admin dapat membuka formulir penambahan buku.
+- Admin dapat mengisi informasi buku.
+- Sistem melakukan validasi terhadap data yang dimasukkan.
+- Data buku berhasil disimpan dan ditampilkan dalam daftar koleksi.
+
+### FR-08 — Edit Buku
+
+**Aktor:** Admin
+
+Sistem harus memungkinkan Admin memperbarui informasi data buku yang sudah tersimpan.
+
+**Kriteria verifikasi:**
+- Admin dapat memilih data buku yang akan diubah.
+- Sistem menampilkan informasi buku yang dipilih.
+- Admin dapat memperbarui informasi buku.
+- Perubahan berhasil disimpan dan ditampilkan pada data terbaru.
+
+### FR-09 — Hapus Buku
+
+**Aktor:** Admin
+
+Sistem harus memungkinkan Admin menghapus data buku yang sudah tidak berlaku dari koleksi.
+
+**Kriteria verifikasi:**
+- Admin dapat memilih data buku yang akan dihapus.
+- Sistem memproses penghapusan data buku.
+- Data buku yang berhasil dihapus tidak lagi ditampilkan dalam daftar koleksi.
+
+### FR-10 — Kelola Stok dan Riwayat
+
+**Aktor:** Admin
+
+Sistem harus memungkinkan Admin memperbarui jumlah stok buku, memperbarui status ketersediaan secara otomatis, dan mencatat riwayat pembaruan stok.
+
+**Kriteria verifikasi:**
+- Admin dapat memperbarui jumlah stok buku.
+- Sistem menyimpan perubahan stok.
 - Status ketersediaan mengikuti jumlah stok terbaru.
-- Perubahan stok yang berhasil dicatat dalam riwayat.
+- Setiap perubahan stok yang berhasil dicatat dalam riwayat pembaruan.
+- Riwayat perubahan stok dapat dilihat oleh Admin.
 
-### FR-09 — Mengelola Kategori Buku
-
-**Aktor:** Admin
-
-Sistem harus memungkinkan admin menambahkan, melihat, mengubah, dan menghapus kategori buku.
-
-Sistem harus menjaga konsistensi relasi antara kategori dan buku.
-
-### FR-10 — Mengelola Lokasi Rak
+### FR-11 — Kelola Kategori dan Rak
 
 **Aktor:** Admin
 
-Sistem harus memungkinkan admin menambahkan, melihat, mengubah, dan menghapus data rak.
+Sistem harus menyediakan fitur pengelolaan kategori buku dan lokasi rak, termasuk penambahan dan perubahan data kategori serta kode lokasi rak.
 
-Setiap buku dapat dihubungkan dengan lokasi rak sesuai struktur data yang disepakati.
+**Kriteria verifikasi:**
+- Admin dapat melihat data kategori dan lokasi rak.
+- Admin dapat menambahkan kategori dan lokasi rak.
+- Admin dapat mengubah informasi kategori dan kode lokasi rak.
+- Data kategori dan rak tersimpan sesuai perubahan yang dilakukan.
 
-### FR-11 — Mengelola Akun Admin
-
-**Aktor:** Admin yang berwenang
-
-Sistem harus menyediakan fungsi pengelolaan akun admin.
-
-Fungsi yang diusulkan:
-
-- Melihat daftar akun.
-- Menambahkan akun.
-- Mengubah informasi akun.
-- Mengelola kredensial secara aman.
-
-Aturan kewenangan dan penghapusan akun: **Perlu dikonfirmasi**.
-
-### FR-12 — Melihat Riwayat Perubahan Stok
+### FR-12 — Kelola Akun dan Logout
 
 **Aktor:** Admin
 
-Sistem harus mencatat dan menampilkan riwayat perubahan stok.
+Sistem harus menyediakan fitur pengelolaan akun Admin atau pengelola ruang baca serta fitur logout untuk mengakhiri sesi pengelolaan.
 
-Informasi minimal:
+**Kriteria verifikasi:**
+- Admin dapat mengakses fitur pengelolaan akun.
+- Admin dapat mengelola informasi akun sesuai fitur yang tersedia.
+- Admin dapat melakukan logout.
+- Setelah logout, sesi pengelolaan berakhir.
 
-- Identitas buku.
-- Jumlah stok sebelum perubahan.
-- Jumlah stok setelah perubahan.
-- Waktu perubahan.
-- Admin yang melakukan perubahan.
+## 4. Keterkaitan Kebutuhan dengan Use Case
 
-Riwayat hanya dapat diakses oleh admin yang telah login.
-
-## 4. Matriks Keterlacakan Kebutuhan
-
-| Requirement | Product Backlog | Aktor |
+| Kebutuhan Fungsional | Use Case | Aktor |
 |---|---|---|
-| FR-01 | PB-01 | Pengunjung |
-| FR-02 | PB-01 | Pengunjung |
-| FR-03 | PB-02 | Pengunjung |
-| FR-04 | PB-02 | Pengunjung |
-| FR-05 | PB-03 | Admin |
-| FR-06 | PB-03 | Admin |
-| FR-07 | PB-04 | Admin |
-| FR-08 | PB-04 | Admin |
-| FR-09 | PB-05 | Admin |
-| FR-10 | PB-05 | Admin |
-| FR-11 | PB-06 | Admin |
-| FR-12 | PB-06 | Admin |
-
-Pemetaan tersebut merupakan usulan awal dan harus disesuaikan dengan dokumen kebutuhan resmi kelompok.
+| FR-01 dan FR-02 — Beranda, katalog, dan pencarian buku | UC-01 | Pengunjung |
+| FR-03 dan FR-04 — Detail, lokasi rak, dan status ketersediaan | UC-02 | Pengunjung |
+| FR-05 dan FR-12 — Login dan logout Admin | UC-03 | Admin |
+| FR-06, FR-07, FR-08, dan FR-09 — Dashboard dan pengelolaan data buku | UC-04 | Admin |
+| FR-10 — Kelola stok dan status ketersediaan | UC-05 | Admin |
+| FR-11 — Kelola kategori dan lokasi rak | UC-06 | Admin |
+| FR-12 — Kelola akun Admin atau petugas | UC-07 | Admin |
 
 ## 5. Kebutuhan Nonfungsional
 
-### NFR-01 — Kemudahan Penggunaan
+Kebutuhan nonfungsional menjelaskan kualitas dan karakteristik yang harus dimiliki oleh sistem FINDLIB.
 
-Antarmuka harus mudah dipahami oleh pengunjung dan admin.
+### NFR-01 — Functional Suitability
 
-### NFR-02 — Keamanan Akses
+Seluruh fungsi sistem harus berjalan sesuai kebutuhan yang telah ditetapkan.
 
-Halaman pengelolaan hanya dapat diakses oleh admin yang terautentikasi. Kata sandi harus disimpan menggunakan hashing yang aman.
+### NFR-02 — Reliability
 
-### NFR-03 — Integritas Data
+Data yang telah disimpan tidak hilang ketika halaman dimuat ulang.
 
-Sistem harus memvalidasi input dan menjaga konsistensi data antar tabel database.
+### NFR-03 — Usability
 
-### NFR-04 — Kompatibilitas
+Antarmuka sistem harus mudah dipahami dan digunakan oleh mahasiswa maupun Admin.
 
-Aplikasi ditujukan untuk digunakan melalui browser modern pada komputer. Dukungan perangkat seluler dan daftar browser pengujian: **Perlu dikonfirmasi**.
+### NFR-04 — Security
 
-### NFR-05 — Pemeliharaan
+Halaman pengelolaan Admin hanya dapat diakses setelah proses autentikasi berhasil.
 
-Struktur kode dan database harus dapat dipahami serta dipelihara oleh tim pengembang.
+### NFR-05 — Maintainability
 
-### NFR-06 — Keandalan Informasi
+Struktur kode dipisahkan berdasarkan fungsi agar lebih mudah dipahami, diperbaiki, dan dikembangkan.
 
-Informasi stok dan status harus konsisten dengan data terakhir yang berhasil disimpan.
+### NFR-06 — Performance Efficiency
 
-Target waktu respons, jumlah pengguna bersamaan, dan ukuran data maksimum: **Perlu dikonfirmasi**.
+Proses pencarian buku dan pemuatan halaman harus memberikan respons yang cepat sehingga pengguna dapat memperoleh informasi dengan mudah.
 
 ## 6. Aturan Bisnis
 
-1. Pengunjung dapat melihat katalog tanpa login.
-2. Hanya Admin yang dapat mengelola data.
-3. Jumlah stok tidak boleh negatif.
-4. Status ketersediaan ditentukan berdasarkan stok.
-5. Informasi ketersediaan mengikuti pembaruan yang dilakukan admin.
-6. Perubahan stok yang berhasil harus tercatat.
-7. Penghapusan kategori atau rak tidak boleh menyebabkan relasi data menjadi tidak konsisten.
-8. FINDLIB tidak menyediakan peminjaman atau reservasi buku.
+1. Pengunjung dapat mengakses beranda dan katalog buku tanpa login.
+2. Hanya Admin yang dapat mengakses fitur pengelolaan sistem.
+3. Pencarian buku dilakukan berdasarkan judul, penulis, atau kategori.
+4. Status ketersediaan ditentukan berdasarkan jumlah stok yang tersimpan di database.
+5. Stok lebih dari 0 menunjukkan status Tersedia.
+6. Stok sama dengan 0 menunjukkan status Tidak Tersedia.
+7. Setiap perubahan stok yang berhasil dicatat dalam riwayat pembaruan.
+8. FINDLIB tidak menyediakan fitur peminjaman, pengembalian, pembayaran denda, maupun reservasi buku.
 
 ## 7. Batasan Pengembangan
 
-- Menggunakan PHP Native.
-- Menggunakan MySQL.
-- Antarmuka menggunakan HTML, CSS, dan JavaScript.
-- Pengembangan lokal menggunakan Laragon.
-- Kolaborasi menggunakan Git dan GitHub.
-- Durasi pengembangan direncanakan empat minggu.
+### 7.1 Teknologi yang Digunakan
 
-## 8. Asumsi dan Hal yang Perlu Dikonfirmasi
+- Bahasa pemrograman sisi server: PHP Native.
+- Database: MySQL.
+- Antarmuka: HTML, CSS, dan JavaScript.
+- Lingkungan pengembangan lokal: Laragon.
+- Editor kode: Visual Studio Code.
+- Kolaborasi dan pengelolaan kode: Git dan GitHub.
 
-1. Data awal buku yang akan digunakan.
-2. Atribut wajib setiap buku.
-3. Mekanisme pembaruan stok.
-4. Detail indikator dashboard.
-5. Aturan pembuatan dan penghapusan akun admin.
-6. Aturan penghapusan kategori dan rak.
-7. Dukungan browser dan perangkat.
-8. Kebutuhan hosting setelah proyek selesai.
-9. Kesesuaian penomoran FR-01 sampai FR-12 dengan laporan.
+### 7.2 Batasan Fitur
+
+Fitur yang dikembangkan:
+1. Beranda dan katalog buku.
+2. Pencarian buku.
+3. Detail buku.
+4. Informasi jumlah stok.
+5. Status ketersediaan.
+6. Login dan logout Admin.
+7. Dashboard Admin.
+8. Pengelolaan data buku.
+9. Pengelolaan stok dan riwayat pembaruan.
+
+Fitur di luar cakupan pengembangan:
+1. Peminjaman buku.
+2. Pengembalian buku.
+3. Pembayaran denda.
+4. Reservasi buku.
+5. Notifikasi WhatsApp atau email.
+6. Integrasi dengan sistem akademik Universitas Halu Oleo.
+
+## 8. Ketentuan Sistem
+
+1. Sistem dirancang untuk Ruang Baca FMIPA Universitas Halu Oleo.
+2. Sistem melibatkan dua aktor utama, yaitu Pengunjung dan Admin.
+3. Pengunjung dapat memperoleh informasi koleksi buku tanpa harus memiliki akun.
+4. Pengelolaan data koleksi dilakukan oleh Admin melalui halaman pengelolaan.
+5. Informasi stok dan status ketersediaan mengikuti data yang tersimpan di database.
+6. Pengembangan sistem menggunakan metode dan teknologi yang telah ditetapkan dalam proyek FINDLIB.
 
 ## 9. Kriteria Penerimaan Keseluruhan Sistem
 
-Sistem dapat diajukan untuk penerimaan apabila:
+Sistem FINDLIB memenuhi kriteria penerimaan apabila fungsi-fungsi yang telah ditetapkan dapat berjalan sesuai kebutuhan, dengan ketentuan:
 
-1. Katalog dapat diakses tanpa login.
-2. Pencarian dan detail buku bekerja.
-3. Stok, status, lokasi rak, dan waktu pembaruan ditampilkan dengan benar.
-4. Admin dapat login dan logout.
-5. Fitur pengelolaan buku, stok, kategori, dan rak bekerja.
-6. Pengelolaan akun admin sesuai kewenangan.
-7. Riwayat perubahan stok dapat ditampilkan.
-8. Akses pengunjung dan admin terpisah.
-9. Tidak terdapat fitur peminjaman atau reservasi.
-10. Seluruh acceptance criteria yang disepakati telah diverifikasi.
+1. Halaman beranda dan katalog dapat diakses tanpa login.
+2. Pencarian buku berdasarkan judul, penulis, atau kategori dapat digunakan.
+3. Detail buku dan lokasi rak dapat ditampilkan.
+4. Jumlah stok dan status ketersediaan ditampilkan sesuai data.
+5. Admin dapat melakukan login dan logout.
+6. Dashboard Admin dapat menampilkan ringkasan statistik koleksi.
+7. Admin dapat menambahkan, mengubah, dan menghapus data buku.
+8. Admin dapat memperbarui stok dan melihat riwayat pembaruan.
+9. Admin dapat mengelola kategori dan lokasi rak.
+10. Admin dapat mengelola akun sesuai fungsi yang tersedia.
+11. Akses antara Pengunjung dan Admin dibatasi sesuai hak masing-masing.
+12. Sistem tidak menyediakan fitur peminjaman, pengembalian, pembayaran denda, maupun reservasi buku.
