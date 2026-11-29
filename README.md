@@ -107,7 +107,6 @@ FINDLIB memiliki batasan sebagai berikut:
 | HTML               | Struktur halaman website                    |
 | CSS                | Tampilan dan tata letak website             |
 | JavaScript         | Interaksi pada halaman                      |
-
 | Laragon            | Lingkungan pengembangan lokal               |
 | Visual Studio Code | Editor kode                                 |
 | Google Chrome      | Menjalankan dan menguji aplikasi web        |
@@ -140,31 +139,7 @@ Kegiatan Scrum yang direncanakan meliputi:
 | Dwi Anggara | Developer 2 |
 | Nadya Trialika | Developer 3 |
 
-## 9. Struktur Repository
-
-```text
-FindLib/
-├── admin/
-│   ├── akun/
-│   ├── buku/
-│   ├── kategori/
-│   └── rak/
-├── assets/
-│   ├── css/
-│   ├── images/
-│   └── js/
-├── config/
-├── database/
-├── docs/
-│   ├── product-backlog.md
-│   ├── requirements.md
-│   └── sprint-review.md
-├── includes/
-├── .gitignore
-└── README.md
-```
-
-## 10. Cara Menjalankan Aplikasi
+## 9. Cara Menjalankan Aplikasi
 
 Berikut langkah-langkah menjalankan aplikasi FINDLIB menggunakan Laragon.
 
@@ -200,19 +175,7 @@ Dokumentasi kebutuhan dan pengembangan produk tersedia pada:
 - [Software Requirements](docs/requirements.md)
 - [Sprint Review](docs/sprint-review.md)
 
-## 12. Status Pengembangan
-
-FINDLIB merupakan proyek Rekayasa Perangkat Lunak (RPL) yang dikembangkan menggunakan metode Agile dengan kerangka kerja Scrum selama empat minggu.
-
-Pengembangan sistem dilakukan secara bertahap berdasarkan Product Backlog dan Sprint Planning yang telah disusun oleh tim.
-
-Setiap fitur dikembangkan, diuji, dan dievaluasi melalui kegiatan Sprint Review untuk memastikan kesesuaiannya dengan kebutuhan pengguna.
-
-**Status proyek:** Dalam pengembangan.
-
-**Status penyelesaian fitur:** Perlu dikonfirmasi berdasarkan perkembangan terbaru proyek.
-
-## 13. Informasi Proyek
+## 12. Informasi Proyek
 
 - Nama proyek: FINDLIB (Find Library)
 - Institusi: Universitas Halu Oleo
